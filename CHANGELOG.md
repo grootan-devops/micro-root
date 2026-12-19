@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.4] - 2026-12-19
+
+### Changed
+
+- Updated `registry.access.redhat.com/ubi9/ubi-micro` from `9.9-1796881716` to `9.9-1797409667`
+
 ## [1.2.3] - 2026-12-14
 
 ### Changed
